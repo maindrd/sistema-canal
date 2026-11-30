@@ -793,7 +793,25 @@
       ],
       "rompeCompatibilidad": false,
       "vueltaAtrasSoloCodigo": false,
-      "nivel": "normal"
+      "nivel": "normal",
+      "parches": [
+        {
+          "numero": 1,
+          "publicadaEl": "2026-11-30T22:21:18.925Z",
+          "imagenes": {
+            "api": "sha256:78af2ae226d7ac2136519a7116fdda51b93143e8772b4aa776cee932968b7e2b",
+            "web": "sha256:d9df1c1e3f9a8b737058b643cfc085248c9dd93af382112c6e6c6c5342b09405"
+          },
+          "paraQuienUsa": [
+            "Repartir clientes: escribes cuántos repartir, puedes dar más a quien tiene menos, la mezcla por campaña o país es pareja de verdad y la vista previa muestra cuántos de cada campaña recibe cada asesor.",
+            "Correo y videollamada: el correo se lee entero, los adjuntos son compactos y las imágenes se pueden ajustar al redactar; la videollamada va en una ventana que mueves y agrandas, y cualquier asesor la puede iniciar sin mostrar su cámara.",
+            "Automatizaciones, importación y acceso: el editor ya no se cierra solo, importar después de deshacer no marca repetidos y el informe dice el motivo de cada fila, los códigos de verificación se envían solos y las pestañas vuelven solas tras actualizar."
+          ],
+          "bloqueadaDesde": null,
+          "critico": false,
+          "motivo": null
+        }
+      ]
     }
   ]
 }
