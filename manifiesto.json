@@ -704,6 +704,66 @@
       "rompeCompatibilidad": false,
       "vueltaAtrasSoloCodigo": false,
       "nivel": "normal"
+    },
+    {
+      "version": "0.12.25-beta",
+      "publicadaEl": "2026-11-27T04:37:18.000Z",
+      "imagenes": {
+        "api": "sha256:871f185db02ac2d705cd3d690b69f9bbc1b896f9f99ae086da9d32d8a9a11e35",
+        "web": "sha256:b527fd3c638624e5971f290073d5a0c0ba4228a9316457cd109729f32eb9a2d9",
+        "pantallas": "sha256:d0dd79c634e44a9463fe23f8e814b7097cb065a253cdb211c03b2cfd8f528cfe",
+        "freeswitch": "sha256:9193e9061425a082e2362f25ba77a6b8e2c4650850e8ddd23897e7a76944d6b3",
+        "analytics": "sha256:735933dc57d00b1b9b836b8f699879332ba6b4736e63c854d9057a221e6e13e0",
+        "pasarelaLlamadas": "sha256:c054e73b987f3a4686548d7c764b0d7aeef5be9a6de6ca5b454d0e3de8935a67"
+      },
+      "paraQuienUsa": [
+        "En una llamada de WhatsApp puedes mostrarle al cliente tu foto o compartir tu pantalla, y volver a la foto cuando quieras; la voz sigue igual. Las llamadas de WhatsApp son más estables: si se corta la red, el servicio se recupera solo, y quien supervisa pasa de escuchar a susurrar o intervenir sin colgar.",
+        "Pantallas: al cambiar una regla de la lista, la TV sigue con el mismo video, en el mismo punto y con el mismo volumen; el tablero encima ya no se queda pegado, «Probar celebración» sale al momento y la mesa ya no repite controles ni hace saltar el volumen.",
+        "Repartir clientes tiene un asistente nuevo con filtros propios y vista previa de quién recibe cuántos. En Correo, los adjuntos se ven sin descargarlos, y desde Docs se puede guardar una copia en el Drive."
+      ],
+      "paraQuienAdministra": [
+        "Automatizaciones (opcional, apagado de fábrica): un servicio de automatizaciones en su propio espacio, con entrada de clientes desde formularios de Facebook y una guía para conectarlo. Lo enciende el superadministrador en Ajustes › Automatizaciones.",
+        "Desde esta versión los arreglos llegan como parches desde Ajustes › Sistema › Actualizaciones: se aplican y se deshacen con un botón, esperan si hay llamadas de WhatsApp en curso y, si quieres, se aplican solos de madrugada (apagado de fábrica). Los parches críticos de seguridad o caídas se aplican solos y avisan.",
+        "WhatsApp cuida los números: los envíos de cada número salen con pausas, los números recién añadidos empiezan con pocas conversaciones nuevas al día, se avisa si una sesión de llamadas se cae y las actualizaciones ya no reconectan WhatsApp si no hace falta. Los límites están en Ajustes › WhatsApp › Límites de envío. Hay reglas de grabación de llamadas de WhatsApp (grabar pasados unos segundos, cuántos días se guardan, por rol o número) y la videollamada tiene su propio permiso y su interruptor."
+      ],
+      "seguridad": true,
+      "accionesManuales": [],
+      "requisitos": [
+        "Espacio libre suficiente para la copia previa y la base nueva durante la actualización."
+      ],
+      "rompeCompatibilidad": false,
+      "vueltaAtrasSoloCodigo": false,
+      "nivel": "normal"
+    },
+    {
+      "version": "0.12.26-beta",
+      "publicadaEl": "2026-11-30T13:10:45.000Z",
+      "imagenes": {
+        "api": "sha256:528e84e9c7c23cb45a93ccc9a646b1a6f43048d6125d13cbfcdafbd23dbd9761",
+        "web": "sha256:aa490dfa10d9b3bba44358a5080f6347e5286205592e869000cda53507352952",
+        "pantallas": "sha256:75b4dfe3c96e53da83b7c4cd35fa5e8f6b5e89818c5953e212ea04f6e2291d40",
+        "freeswitch": "sha256:9193e9061425a082e2362f25ba77a6b8e2c4650850e8ddd23897e7a76944d6b3",
+        "analytics": "sha256:735933dc57d00b1b9b836b8f699879332ba6b4736e63c854d9057a221e6e13e0",
+        "pasarelaLlamadas": "sha256:bfb0b005851bd166738df7c689a9e6c6b92d640d7802b662df6a66e19bcd7877"
+      },
+      "paraQuienUsa": [
+        "Videollamada de WhatsApp: puedes ver la cámara o la pantalla del cliente, verte a ti mismo en miniatura y guardar una «Captura» en la ficha del cliente. Si la llamada se graba, también queda la imagen y se ve dentro del sistema como en la llamada. Las grabaciones de WhatsApp las oye solo quien tiene permiso, y el asesor las suyas mientras el cliente siga siendo suyo.",
+        "WhatsApp: los mensajes que superan el ritmo de un número quedan «En espera» y salen solos, sin error; las fotos de los contactos cargan más rápido; la barra de la llamada va en una sola fila y en la ficha eliges desde qué número llamar.",
+        "Pantallas: la búsqueda de YouTube marca antes de añadir los videos que la TV no puede reproducir y es más rápida; la cola agrupa las listas para quitarlas enteras o marcar varios videos; la Mesa se pliega por secciones y la TV se mantiene sincronizada aunque cargue lento."
+      ],
+      "paraQuienAdministra": [
+        "Verificación en dos pasos: el administrador entrega un «código de alta» de un solo uso desde la ficha del usuario, y puede fijar una fecha desde la que será obligatoria, con aviso dentro de la sesión. Si muchas contraseñas fallan desde una misma red, esa red se frena unos minutos y se avisa; se desbloquea desde Políticas.",
+        "Actividad solo la ven quienes supervisan (el asesor ve su historial en la ficha del cliente y en «Mi desempeño») y el superadministrador elige su icono en Ajustes › General. Almacenamiento muestra el disco en una dona, con un botón para liberar copias viejas que siempre conserva la más reciente, y los parches pendientes se ven en una tarjeta con «Aplicar ahora».",
+        "Automatizaciones: el editor se abre en la dirección de Pantallas, separado del sistema por seguridad; las direcciones de los webhooks no cambian. Hay plantillas listas para Facebook, Google Sheets y formularios web, con reenvío automático si el sistema no responde."
+      ],
+      "seguridad": true,
+      "accionesManuales": [],
+      "requisitos": [
+        "Espacio libre suficiente para la copia previa y la base nueva durante la actualización."
+      ],
+      "rompeCompatibilidad": false,
+      "vueltaAtrasSoloCodigo": false,
+      "nivel": "normal"
     }
   ]
 }
