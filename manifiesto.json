@@ -764,6 +764,36 @@
       "rompeCompatibilidad": false,
       "vueltaAtrasSoloCodigo": false,
       "nivel": "normal"
+    },
+    {
+      "version": "0.12.27-beta",
+      "publicadaEl": "2026-11-30T18:00:00.000Z",
+      "imagenes": {
+        "api": "sha256:77fa9bc30122961fa204398bf3a12327a41f455fba56d6f02e7da52188cd2146",
+        "web": "sha256:ae20f7e59d502e5b460810ce089179f1d3d9c64ffbf74c8e232f8623dbca6349",
+        "pantallas": "sha256:75b4dfe3c96e53da83b7c4cd35fa5e8f6b5e89818c5953e212ea04f6e2291d40",
+        "freeswitch": "sha256:9193e9061425a082e2362f25ba77a6b8e2c4650850e8ddd23897e7a76944d6b3",
+        "analytics": "sha256:735933dc57d00b1b9b836b8f699879332ba6b4736e63c854d9057a221e6e13e0",
+        "pasarelaLlamadas": "sha256:bfb0b005851bd166738df7c689a9e6c6b92d640d7802b662df6a66e19bcd7877"
+      },
+      "paraQuienUsa": [
+        "Clientes entrantes: hay una pantalla nueva en CRM › Gestión › Entrantes. Al aprobar eliges pasarlo a la Base o a un asesor, o repartir varios a la vez; si el cliente ya existe, puedes unirlo con su ficha. Nada de lo que entra se borra y puedes descargarlo en una hoja de cálculo.",
+        "Videollamada de WhatsApp como en el celular: el video del cliente se adapta a su forma, tu video va en una miniatura que puedes mover, intercambiar u ocultar, y el botón de llamar vuelve a funcionar para quien ve a todos los clientes.",
+        "Pantallas: el video va más parejo entre las TV, sin saltos que se noten, y al arrancar una lista suena una sola TV."
+      ],
+      "paraQuienAdministra": [
+        "Automatizaciones: el editor de automatizaciones tiene su propia dirección y se entra sin contraseña. Ajustes › Automatizaciones quedó más simple.",
+        "Las copias del sistema ahora incluyen las automatizaciones, y estas se actualizan solas junto con el sistema.",
+        "El icono de Actividad es siempre el que elige el superadministrador, también con el paquete de iconos Phosphor."
+      ],
+      "seguridad": false,
+      "accionesManuales": [],
+      "requisitos": [
+        "Espacio libre suficiente para la copia previa y la base nueva durante la actualización."
+      ],
+      "rompeCompatibilidad": false,
+      "vueltaAtrasSoloCodigo": false,
+      "nivel": "normal"
     }
   ]
 }
