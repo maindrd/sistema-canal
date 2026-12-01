@@ -810,6 +810,22 @@
           "bloqueadaDesde": null,
           "critico": false,
           "motivo": null
+        },
+        {
+          "numero": 2,
+          "publicadaEl": "2026-12-01T01:39:07.987Z",
+          "imagenes": {
+            "api": "sha256:1c3722385eb54e954574c5963c042ae288c8a8b89d1ce37fb07f7073f8b6839d",
+            "web": "sha256:9b543961b183d453bf8770259b318b81e89a8fed9d0af815115560e24ecbc166"
+          },
+          "paraQuienUsa": [
+            "Videollamada de WhatsApp: el cliente ve solo la foto de perfil del número o las iniciales de su nombre; ya no se ve nada de la empresa ni del asesor. El video del cliente y las grabaciones se ven derechos.",
+            "Llamadas de WhatsApp: se quitó el botón de poner en espera; solo aparece «En espera · Retomar» cuando la llamada se apartó sola.",
+            "Clientes que llegan: el texto del formulario queda como primer comentario al aprobarlos en Entrantes; al importar ya no se pierden campaña, país, etapa ni fuente, y Repartir no muestra campaña ni país a quien no puede verlos."
+          ],
+          "bloqueadaDesde": null,
+          "critico": true,
+          "motivo": "Corrige el video del cliente que se veía de cabeza y la imagen que el cliente ve en la videollamada."
         }
       ]
     }
