@@ -828,6 +828,37 @@
           "motivo": "Corrige el video del cliente que se veía de cabeza y la imagen que el cliente ve en la videollamada."
         }
       ]
+    },
+    {
+      "version": "0.12.28-beta",
+      "publicadaEl": "2026-12-01T10:30:10.703Z",
+      "imagenes": {
+        "api": "sha256:e0cc2aef2f0bd6d4bef23c179bbc164dcf29ff077aab01859e1c472247cd3eaf",
+        "web": "sha256:516e4cc70a0b96012f1fcde0f7ad9bb7d76d8159cc1a0491f6df6deacdf43252",
+        "pantallas": "sha256:75b4dfe3c96e53da83b7c4cd35fa5e8f6b5e89818c5953e212ea04f6e2291d40",
+        "freeswitch": "sha256:9193e9061425a082e2362f25ba77a6b8e2c4650850e8ddd23897e7a76944d6b3",
+        "analytics": "sha256:735933dc57d00b1b9b836b8f699879332ba6b4736e63c854d9057a221e6e13e0",
+        "pasarelaLlamadas": "sha256:bfb0b005851bd166738df7c689a9e6c6b92d640d7802b662df6a66e19bcd7877"
+      },
+      "paraQuienUsa": [
+        "Reportes: la portada tiene un filtro por periodo, campaña, mesa, asesor y origen, el embudo de llegaron, atendidos, con cita y compraron, y un resumen por campaña. El cierre del mes se proyecta con el ritmo real de cada día de la semana y se muestra como «entre X y Y»; tus gráficos guardados siguen al final en «Mis gráficos».",
+        "Automatizaciones: con «+ Conectar» se enlaza una página de Facebook en cuatro pasos, eligiendo la campaña de cada formulario y a dónde va cada pregunta, con «Probar» antes de activar. Cada conexión muestra su estado y se puede pausar o cambiar.",
+        "La importación de clientes es unas tres veces más rápida y la pantalla de Reloj aprovecha el ancho sin correr los elementos a la derecha."
+      ],
+      "paraQuienAdministra": [
+        "Las campañas se guardan siempre en mayúsculas, también si alguien las escribe por otra vía, y los permisos de llamadas de WhatsApp vienen de fábrica por rol: ver video desde Asesor, transferir desde Team Leader y rechazar solo Administración.",
+        "Las actualizaciones y la instalación dejan configurada sola la red del servidor y comprueban que cada servicio quedó con su versión nueva. Los parches urgentes se aplican solos aunque la imagen lleve otra etiqueta.",
+        "Las automatizaciones reciben avisos del sistema cuando llega un cliente, cambia de etapa, se vende o se pierde una llamada, con firma y reintentos si no responden."
+      ],
+      "seguridad": false,
+      "accionesManuales": [],
+      "requisitos": [
+        "Espacio libre suficiente para la copia previa y la base nueva durante la actualización."
+      ],
+      "rompeCompatibilidad": false,
+      "vueltaAtrasSoloCodigo": false,
+      "nivel": "obligatoria",
+      "modo": "inmediata"
     }
   ]
 }
