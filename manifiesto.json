@@ -859,6 +859,37 @@
       "vueltaAtrasSoloCodigo": false,
       "nivel": "obligatoria",
       "modo": "inmediata"
+    },
+    {
+      "version": "0.12.29-beta",
+      "publicadaEl": "2026-12-01T16:59:40.033Z",
+      "imagenes": {
+        "api": "sha256:3a5c6e3120fa77004c9ab387f5391a3f4ff0f9e4e24c2bf279ecba7a39a3d0ae",
+        "web": "sha256:693024896d6285863e92c61ba800b191732fe4641a6ff6556a5afb97ffa27895",
+        "pantallas": "sha256:75b4dfe3c96e53da83b7c4cd35fa5e8f6b5e89818c5953e212ea04f6e2291d40",
+        "freeswitch": "sha256:9193e9061425a082e2362f25ba77a6b8e2c4650850e8ddd23897e7a76944d6b3",
+        "analytics": "sha256:735933dc57d00b1b9b836b8f699879332ba6b4736e63c854d9057a221e6e13e0",
+        "pasarelaLlamadas": "sha256:bfb0b005851bd166738df7c689a9e6c6b92d640d7802b662df6a66e19bcd7877"
+      },
+      "paraQuienUsa": [
+        "Importar clientes: al empezar eliges la campaña para los que no traen, si van a la Base o se reparten, y qué hacer si el cliente ya existe. Las columnas se recuerdan por proveedor, los problemas se corrigen fila por fila y la importación sigue aunque cambies de pantalla. Los posibles repetidos quedan en Base › Por revisar.",
+        "Entrantes: cada cliente en una línea, con filtros y agrupaciones que armas y guardas, acciones en bloque y descarga por período. Si llega una campaña que no existe, «Resolver» la manda a una existente o crea una nueva, y el país se completa con el del número.",
+        "Llamadas se filtra y agrupa como quieras, el chat tiene un solo botón «Llamar» y en la Agenda los controles quedan junto al título."
+      ],
+      "paraQuienAdministra": [
+        "El panel de cada origen de clientes muestra cuántos llegaron, cuántos se rechazaron y por qué, y guarda las reglas de campaña y el interruptor de país por número.",
+        "La campaña y el país ocultos para un usuario tampoco salen ni se pueden filtrar desde el servidor.",
+        "Al importar, completar o reemplazar un cliente existente respeta los permisos y queda en el historial y en la auditoría."
+      ],
+      "seguridad": false,
+      "accionesManuales": [],
+      "requisitos": [
+        "Espacio libre suficiente para la copia previa y la base nueva durante la actualización."
+      ],
+      "rompeCompatibilidad": false,
+      "vueltaAtrasSoloCodigo": false,
+      "nivel": "obligatoria",
+      "modo": "inmediata"
     }
   ]
 }
