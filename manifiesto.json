@@ -815,8 +815,8 @@
           "numero": 2,
           "publicadaEl": "2026-12-01T01:39:07.987Z",
           "imagenes": {
-            "api": "sha256:1c3722385eb54e954574c5963c042ae288c8a8b89d1ce37fb07f7073f8b6839d",
-            "web": "sha256:9b543961b183d453bf8770259b318b81e89a8fed9d0af815115560e24ecbc166"
+            "api": "sha256:61d6438fe99acb7039a26302c96877be16c22698f15c1f959117d20feac4da8b",
+            "web": "sha256:587d90c7c16479e51a9402f6a9271c4e4577c2f2fb905650403670f61ec9ba0f"
           },
           "paraQuienUsa": [
             "Videollamada de WhatsApp: el cliente ve solo la foto de perfil del número o las iniciales de su nombre; ya no se ve nada de la empresa ni del asesor. El video del cliente y las grabaciones se ven derechos.",
