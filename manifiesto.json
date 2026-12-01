@@ -889,7 +889,25 @@
       "rompeCompatibilidad": false,
       "vueltaAtrasSoloCodigo": false,
       "nivel": "obligatoria",
-      "modo": "inmediata"
+      "modo": "inmediata",
+      "parches": [
+        {
+          "numero": 1,
+          "publicadaEl": "2026-12-01T18:51:11.899Z",
+          "imagenes": {
+            "api": "sha256:cc312687717e4eb8024834f86890d0039f8fbeae5bae391a46a2e917b8d1f3ba",
+            "web": "sha256:ad65beda3ac297d5f7b60375bc35384e5d6304da14fc5130d2984e9c25d58648"
+          },
+          "paraQuienUsa": [
+            "Entrantes: los supervisores ven y reparten los clientes que llegan de todos los orígenes (Facebook, hojas o formularios), aunque el origen no tenga mesa.",
+            "El primer comentario de un cliente que llega por un formulario se muestra solo con su icono, como el de un cliente importado, y ya no aparece como si lo hubiera escrito quien lo aprobó.",
+            "En el panel de cada origen se elige qué ve el asesor: los datos del anuncio quedan de fábrica solo para supervisión y la fecha del registro puede mostrarse con hora o solo la fecha."
+          ],
+          "bloqueadaDesde": null,
+          "critico": true,
+          "motivo": "Los supervisores no veían los clientes entrantes de Facebook y el comentario inicial mostraba al asesor datos internos del anuncio."
+        }
+      ]
     }
   ]
 }
