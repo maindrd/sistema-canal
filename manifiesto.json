@@ -908,6 +908,36 @@
           "motivo": "Los supervisores no veían los clientes entrantes de Facebook y el comentario inicial mostraba al asesor datos internos del anuncio."
         }
       ]
+    },
+    {
+      "version": "0.12.30-beta",
+      "publicadaEl": "2026-12-09T08:49:32.091Z",
+      "imagenes": {
+        "api": "sha256:9b0d426e22457488402ff5673ec40aa2a4cec6fcc572268f9bd8328c8cad73a6",
+        "web": "sha256:02dae65fca1c2fa123e0f20f89d5be88aacf414f5c8f1b0026cb801a49730afd",
+        "pantallas": "sha256:c79e8a16dae73244a1f2cd768eba402ed9a2adc7c14131df83e63d27ccafb096",
+        "freeswitch": "sha256:7bff886ac87723a3743d69d928837732f34d9a693dc7222030f2d274bddf4ccc",
+        "analytics": "sha256:d40888048468db72f02f1db096d26d5fe96202be349dab5f2976ee34ae3bf327",
+        "pasarelaLlamadas": "sha256:f9190b88723a49071d587a171ab353dd9194010ee18b86f65776640eb509e2f3"
+      },
+      "paraQuienUsa": [
+        "Clientes: «Asignar» usa la misma lista de personas que «Repartir», y si cierras «Repartir» sin repartir no se aprueba nada. Asignar muchos clientes a la vez es mucho más rápido. «Editar en bloque» queda solo para Administradores y superiores. El Supervisor, y quien no tenga el permiso de Meta, ya no ve las líneas de Meta en las notas. Las citas canceladas ya no aparecen en el calendario.",
+        "WhatsApp: la grabación de llamadas ahora se elige por persona. Los asesores no se graban, y a quien entre nuevo en esos roles hay que añadirlo en Ajustes › WhatsApp › Llamadas. Cada cliente tiene una conversación por cada número de la empresa, así que verás más filas. Puedes corregir un mensaje ya enviado durante un rato, y si otro asesor ya está llamando a ese cliente, te avisa.",
+        "Chat: videollamada entre dos personas y compartir pantalla, según tu rol. El asesor recibe las llamadas del chat de un superior aunque él no pueda llamar, y ve su panel de llamada. El teléfono se vuelve a conectar solo, el correo que estaba atascado vuelve a avanzar y el sistema carga más rápido."
+      ],
+      "paraQuienAdministra": [
+        "Permisos: ya no hay atajos por nivel. Quien supervisaba solo por su nivel necesita ahora el permiso en su rol. Un Administrador de una mesa ya no puede dar permisos fuera de ella, y las pantallas de TV tienen permisos por partes con «Su mesa».",
+        "WhatsApp: cada número se vincula en un solo lugar con un asistente de dos pasos, y la grabación automática se arma con reglas por número, persona, mesa o campaña. En Entrantes hay una tarjeta por cada flujo que trae clientes y reglas de campaña por origen.",
+        "Copias de seguridad más livianas: la del día siguiente no repite lo que no cambió. La copia lleva la clave del segundo factor, así que guárdala como un secreto. El sistema avisa cuando el disco pasa del 85 % y cuando está casi lleno."
+      ],
+      "seguridad": true,
+      "accionesManuales": [],
+      "requisitos": [
+        "Espacio libre suficiente para la copia previa y la base nueva durante la actualización."
+      ],
+      "rompeCompatibilidad": false,
+      "vueltaAtrasSoloCodigo": false,
+      "nivel": "normal"
     }
   ]
 }
